@@ -1,12 +1,11 @@
-![LOGO-MINED](Aspose.Words.da15a3f0-098c-4b22-8317-ec239afe5d61.001.png)
 
 **Entregable # 1 – Arquitectura MVC**
 
 1. **Logo equipo**
+![](https://github.com/jdacevedol/Software/blob/main/logo.png)
 
-![](Aspose.Words.da15a3f0-098c-4b22-8317-ec239afe5d61.002.png)
 
-1. **Modelo verbal definitivo**
+2. **Modelo verbal definitivo**
 
 **Idea:**
 
@@ -27,11 +26,11 @@ El área de operación del proyecto se restringirá a la ciudad de Medellín y s
 
 Se brinda disponibilidad en componentes, comodidad y trazabilidad de compra a la comunidad donde el proyecto será utilizado (Medellín).
 
-1. **Diagrama de clases**
+3. **Diagrama de clases**
 
-![](Aspose.Words.da15a3f0-098c-4b22-8317-ec239afe5d61.003.png)
+![](https://github.com/jdacevedol/Software/blob/main/Diagrama%20de%20Clases.png)
 
-1. **Diagrama de arquitectura**
+4. **Diagrama de arquitectura**
 
-![](Aspose.Words.da15a3f0-098c-4b22-8317-ec239afe5d61.004.png)
+![](https://github.com/jdacevedol/Software/blob/main/DIagrama%20de%20Despliegue.png)
 
