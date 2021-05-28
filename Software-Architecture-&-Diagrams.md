@@ -28,9 +28,9 @@ Se brinda disponibilidad en componentes, comodidad y trazabilidad de compra a la
 
 3. **Diagrama de clases**
 
-![](https://github.com/jdacevedol/Software/blob/main/Diagrama%20de%20Clases.png)
+![](https://github.com/jdacevedol/Software/blob/main/Diagrama%20de%20Clases%20%20Proyecto.png)
 
 4. **Diagrama de arquitectura**
 
-![](https://github.com/jdacevedol/Software/blob/main/DIagrama%20de%20Despliegue.png)
+![](https://github.com/jdacevedol/Software/blob/main/Diagrama_de_Despliegue.png)
 
